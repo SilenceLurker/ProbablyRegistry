@@ -1,0 +1,10 @@
+bin/
+obj/
+packages/
+
+**/bin/
+**/obj/
+/packages/
+/dist/
+.vs/
+*.user
